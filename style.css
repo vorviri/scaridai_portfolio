@@ -1774,6 +1774,56 @@ footer a:hover { border-bottom-color: #fff; }
   .floating-fish { width: 140px; right: 4%; bottom: 6%; }
 }
 
+/* Исправление отступа между хедером и заголовком */
+.hero-top {
+  padding: 80px 22px 0;
+}
+
+.hero-title-block {
+  top: 90px;
+}
+
+/* Описание — делаем относительным, чтобы не уезжало */
+.hero-description {
+  position: relative;
+  top: auto;
+  left: auto;
+  margin: 30px 22px 0;
+  max-width: 100%;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Рыба — поднимаем выше */
+.hero-fish-center {
+  width: 260px;
+  left: 50%;
+  bottom: 25%;
+  transform: translateX(-50%);
+}
+
+/* Кнопка scroll — поднимаем выше, чтобы не перекрывала текст */
+.hero-scroll-btn {
+  bottom: 120px;
+  width: 40px;
+  height: 40px;
+}
+
+/* Нижняя строка — поднимаем выше */
+.hero-bottom-line {
+  padding: 16px 22px 24px;
+  gap: 8px 12px;
+}
+
+.hero-bottom-line .name {
+  font-size: 11px;
+  margin-bottom: 2px;
+}
+
+.hero-bottom-line span,
+.hero-bottom-line a {
+  font-size: 10px;
+}
 /* ========================================
 REDUCED MOTION
 ======================================== */
