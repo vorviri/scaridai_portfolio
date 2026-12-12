@@ -1774,7 +1774,16 @@ footer a:hover { border-bottom-color: #fff; }
   .floating-fish { width: 140px; right: 4%; bottom: 6%; }
 }
 
-/* Исправление отступа между хедером и заголовком */
+/* ========================================
+REDUCED MOTION
+======================================== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+/* ====== ФИКС МОБИЛЬНОЙ ВЁРСТКИ ====== */
+@media (max-width: 760px) {
+
 .hero-top {
   padding: 80px 22px 0;
 }
@@ -1783,7 +1792,6 @@ footer a:hover { border-bottom-color: #fff; }
   top: 90px;
 }
 
-/* Описание — делаем относительным, чтобы не уезжало */
 .hero-description {
   position: relative;
   top: auto;
@@ -1794,7 +1802,6 @@ footer a:hover { border-bottom-color: #fff; }
   line-height: 1.5;
 }
 
-/* Рыба — поднимаем выше */
 .hero-fish-center {
   width: 260px;
   left: 50%;
@@ -1802,14 +1809,12 @@ footer a:hover { border-bottom-color: #fff; }
   transform: translateX(-50%);
 }
 
-/* Кнопка scroll — поднимаем выше, чтобы не перекрывала текст */
 .hero-scroll-btn {
   bottom: 120px;
   width: 40px;
   height: 40px;
 }
 
-/* Нижняя строка — поднимаем выше */
 .hero-bottom-line {
   padding: 16px 22px 24px;
   gap: 8px 12px;
@@ -1824,12 +1829,3 @@ footer a:hover { border-bottom-color: #fff; }
 .hero-bottom-line a {
   font-size: 10px;
 }
-/* ========================================
-REDUCED MOTION
-======================================== */
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition-duration: .01ms !important; }
-  .reveal { opacity: 1; transform: none; }
-}
-/* ====== ФИКС МОБИЛЬНОЙ ВЁРСТКИ ====== */
-@media (max-width: 760px) {
