@@ -1781,3 +1781,101 @@ REDUCED MOTION
   *, *::before, *::after { transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+/* ====== ФИКС МОБИЛЬНОЙ ВЁРСТКИ ====== */
+@media (max-width: 760px) {
+
+  /* Хедер: ссылки не слипаются */
+  .topbar {
+    flex-wrap: wrap !important;
+    gap: 10px 16px;
+    padding: 16px 20px !important;
+  }
+  .topbar nav {
+    width: 100%;
+    justify-content: flex-start !important;
+    gap: 12px 16px !important;
+    flex-wrap: wrap !important;
+    margin-top: 10px !important;
+    overflow-x: visible !important;
+  }
+  .topbar nav a {
+    font-size: 11px !important;
+    white-space: nowrap;
+  }
+
+  /* Главная: описание не абсолютное, идёт потоком */
+  .hero-description {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    margin: 20px 20px 0 !important;
+    max-width: 100% !important;
+    font-size: 13px !important;
+    z-index: 3;
+  }
+
+  /* Главная: нижняя строка переносится */
+  .hero-bottom-line {
+    flex-wrap: wrap !important;
+    gap: 10px 14px !important;
+    justify-content: center !important;
+    padding: 20px !important;
+  }
+  .hero-bottom-line .name {
+    width: 100% !important;
+    text-align: center !important;
+    margin-right: 0 !important;
+    margin-bottom: 4px !important;
+  }
+
+  /* Проекты: заголовок меньше, влезает целиком */
+  .project-hero-title {
+    font-size: clamp(36px, 12vw, 80px) !important;
+    line-height: 0.92 !important;
+  }
+  .project-hero-alt-title {
+    font-size: clamp(32px, 11vw, 72px) !important;
+    line-height: 0.92 !important;
+  }
+
+  /* Цифра на фоне — делаем видимой */
+  .hero-bg-number {
+    display: block !important;
+    font-size: clamp(100px, 30vw, 200px) !important;
+    top: 60px !important;
+    right: 10px !important;
+    opacity: 0.07 !important;
+    z-index: 1;
+  }
+  .project-hero-title,
+  .project-hero-alt-title {
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Навигация между проектами — в строку, по краям */
+  .project-nav {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    grid-template-columns: unset !important;
+    padding: 30px 20px !important;
+    gap: 16px !important;
+  }
+  .project-nav-prev {
+    flex: 1;
+    justify-content: flex-start !important;
+    text-align: left !important;
+  }
+  .project-nav-next {
+    flex: 1;
+    justify-content: flex-end !important;
+    text-align: right !important;
+    flex-direction: row-reverse !important;
+  }
+  .project-nav .nav-title {
+    font-size: 12px !important;
+    line-height: 1.3;
+  }
+}
