@@ -1784,6 +1784,9 @@ REDUCED MOTION
 /* ====== ФИКС МОБИЛЬНОЙ ВЁРСТКИ ====== */
 @media (max-width: 760px) {
 
+  .hero-scroll-btn {
+  display: none;
+}
 .hero-top {
   padding: 80px 22px 0;
 }
