@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Портфолио художницы Скаридай — Воронова Вита. Иллюстрация, графический дизайн, анимация.">
+<title>СКАРИДАЙ — Воронова Вита</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<!-- Тултип -->
+<div class="tip" id="tip" aria-hidden="true"></div>
+<header class="topbar">
+<a href="index.html">СКАРИДАЙ</a>
+<nav aria-label="Основная навигация">
+<a href="index.html#works">Проекты</a>
+<a href="index.html#diary">Скетчбук</a>
+<a href="index.html#about">Обо мне</a>
+<a href="index.html#contacts">Контакты</a>
+</nav>
+</header>
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+<div class="hero-top"></div>
+<div class="hero-title-block">
+<h1 class="hero-title-line">ПОРТФОЛИО</h1>
+<h1 class="hero-title-line">СКАРИДАЙ</h1>
+</div>
+<div class="hero-description">
+Делаю интерфейсы, анимацию, иллюстрацию и всё, что между ними. Собираю проекты из разных дисциплин — потому что скучно делать что-то одно.
+</div>
+<div class="hero-fish-center"><img src="images/fish1.png" alt="Рыба-попугай — символ проекта"></div>
+<button class="hero-scroll-btn" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})" aria-label="Узнать больше">
+<svg viewBox="0 0 24 24">
+<path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+</svg>
+</button>
+<div class="hero-bottom-line">
+<span class="name">ВОРОНОВА ВИТА</span>
+<span>Дизайнер</span>
+<a href="mailto:vorvi.ri@yandex.ru">vorvi.ri@yandex.ru</a>
+<a href="https://vk.ru/scaridai" target="_blank" rel="noopener">ВКонтакте ↗</a>
+</div>
+</section>
+
+<!-- ОБО МНЕ -->
+<section class="about reveal" id="about">
+<div class="about-photo"><img src="images/about.jpg" alt="Портрет Виты"></div>
+<div class="about-right">
+<div class="about-copy">
+<div class="section-kicker">Немного обо мне / 01</div>
+<h2>НЕМНОГО<br>ОБО МНЕ</h2>
+<p>ПРИВЕТ, Я ВИТА.
+Дизайнер, который не может выбрать одну специализацию. UX/UI, анимация, графика, иллюстрация, нейросети — мне интересно везде, где можно собрать визуальную историю из разных кусков.
+Работаю на стыке: могу спроектировать интерфейс, нарисовать для него персонажа, оживить его в ролике и упаковать всё в стикеры и иллюстрации. </p>
+</div>
+<div class="about-note">
+<div class="qa-q">Почему скаридай?</div>
+<div class="qa-a">Скарида — это рыба-попугай на латыни. Потому что я Рыбы по гороскопу и вообще быстро вливаюсь во что угодно, как рыба в воде. А попугай это просто рандом: мне просто понравилось слово. Стильно звучит, красиво пишется. Вот и прижилось.</div>
+<button class="btn-next" onclick="document.getElementById('works').scrollIntoView({behavior: 'smooth'})">
+Далее
+<svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+</button>
+</div>
+</div>
+</section>
+
+<!-- ПРОЕКТЫ -->
+<section class="works reveal" id="works">
+<div class="works-scroll-indicator" id="worksIndicator">
+<div class="works-scroll-line" id="scrollLine"></div>
+</div>
+<div class="works-intro">
+<div>
+<div class="section-kicker">01—04 / 2023—2026</div>
+<h2 class="section-heading">ИЗБРАННЫЕ<br>РАБОТЫ.</h2>
+<p style="font-size:12px;line-height:1.6;max-width:220px">Пять проектов, в которых я пробую разное: от интерфейсов до анимации и нейросетей. В каждом своя задача и свой язык.</p>
+</div>
+<button class="btn-primary" id="openModal">Обсудить проект ↗</button>
+</div>
+<div class="works-grid">
+<a class="work-card" href="project-1.html">
+<div class="work-image"><img src="images/project-1-1.jpg" alt="Проект первый" loading="lazy"></div>
+<div class="work-caption"><span>01 / Графический дизайн</span><span>2026</span></div>
+</a>
+<a class="work-card" href="project-2.html">
+<div class="work-image"><img src="images/project-2-1.jpg" alt="Проект второй" loading="lazy"></div>
+<div class="work-caption"><span>02 / Стикеры</span><span>2026</span></div>
+</a>
+<a class="work-card" href="project-3.html">
+<div class="work-image"><img src="images/project-3-1.jpg" alt="Проект третий" loading="lazy"></div>
+<div class="work-caption"><span>03 / Анимация</span><span>2025</span></div>
+</a>
+<a class="work-card" href="project-4.html">
+<div class="work-image"><img src="images/project-4-1.jpg" alt="Проект четвертый" loading="lazy"></div>
+<div class="work-caption"><span>04 / UX/UI</span><span>2026</span></div>
+</a>
+<a class="work-card" href="project-5.html">
+<div class="work-image"><img src="images/project-5-1.jpg" alt="Проект пятый" loading="lazy"></div>
+<div class="work-caption"><span>05 / Нейроконтент</span><span>2026</span></div>
+</a>
+</div>
+</section>
+
+<!-- ДНЕВНИК -->
+<section class="diary reveal" id="diary">
+<div class="diary-intro">
+<div>
+<div class="section-kicker" style="color:#b9b1a6">04 / Личный архив</div>
+<h2 class="section-heading">СКЕТЧБУК.</h2>
+<p>Наброски, заметки, вдохновение и случайные находки.</p>
+</div>
+<button class="btn-sketchbook" id="openBook">Заглянуть в мой скетчбук ↗</button>
+</div>
+<div class="diary-collage">
+<figure><img src="images/sketch-1.jpg" alt="Рисунок из скетчбука"></figure>
+<figure><img src="images/sketch-2.jpg" alt="Фрагмент визуального дневника"></figure>
+<figure><img src="images/sketch-3.jpg" alt="Фотография из личного архива"></figure>
+</div>
+</section>
+
+<!-- ПРАКТИКА -->
+<section class="practice reveal">
+<div class="practice-intro">
+<div class="section-kicker">05 / Практика</div>
+<h2 class="section-heading">ЧТО Я<br>ДЕЛАЮ?</h2>
+<p>Не ограничиваюсь одной дисциплиной. Беру то, что нужно проекту.</p>
+</div>
+<div class="practice-list">
+<div class="practice-item" data-tip="Ручная и цифровая иллюстрация: персонажи, обложки, editorial"><span>01</span>Иллюстрация</div>
+<div class="practice-item" data-tip="Направление визуального проекта: стиль, концепция, контроль исполнения"><span>04</span>Арт-дирекшн</div>
+<div class="practice-item" data-tip="Макеты, типографика, айдентика, вёрстка печатных и цифровых материалов"><span>02</span>Графический дизайн</div>
+<div class="practice-item" data-tip="Генерация визуала для брендов и соцсетей"><span>05</span>Нейроарт</div>
+<div class="practice-item" data-tip="2D-анимация, моушн-графика, анимированные иллюстрации"><span>03</span>Моушн-дизайн</div>
+<div class="practice-item" data-tip="Свободные художественные опыты вне коммерческих задач"><span>06</span>Эксперименты</div>
+</div>
+<div class="practice-art"><img src="images/doodle.jpg" alt="Авторский рисунок"></div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="contact reveal" id="contacts">
+<div>
+<div class="section-kicker" style="color:rgba(255,255,255,.7)">06 / Контакты</div>
+<h2>Let's go, <br>СЮДА, БЛИН</h2>
+</div>
+<div class="contact-links">
+<a href="https://vk.ru/scaridai" target="_blank" rel="noopener">ВКонтакте ↗</a>
+<a href="mailto:vorvi.ri@yandex.ru">Email ↗</a>
+</div>
+</section>
+
+<footer>
+<span>© СКАРИДАЙ / ВОРОНОВА ВИТА</span>
+<a href="#top">Наверх ↑</a>
+<span>Сделано с интересом</span>
+</footer>
+</main>
+
+<!-- Модальное окно формы -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-label="Форма обратной связи">
+<div class="modal-form">
+<button class="modal-close" id="modalClose">✕</button>
+<h3>Обсудить проект</h3>
+<form id="contactForm">
+<div class="form-group">
+<label for="userName">Ваше имя</label>
+<input type="text" id="userName" name="userName" required placeholder="Введите ваше имя">
+</div>
+<div class="form-group">
+<label for="userPhone">Номер телефона</label>
+<input type="tel" id="userPhone" name="userPhone" required placeholder="+7 (___) ___-__-__">
+</div>
+<button type="submit" class="btn-submit">Отправить запрос</button>
+</form>
+</div>
+</div>
+
+<!-- Окно подтверждения -->
+<div class="success-modal" id="successModal" role="dialog" aria-modal="true">
+<div class="success-content">
+<div class="success-icon">
+<svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+</div>
+<h3>Заявка отправлена!</h3>
+<p>Спасибо за интерес к моему творчеству. Я свяжусь с вами в ближайшее время.</p>
+<button class="btn-close-success" id="closeSuccess">Отлично</button>
+</div>
+</div>
+
+<!-- Книжка -->
+<div class="book-overlay" id="bookOverlay" role="dialog" aria-modal="true" aria-label="Скетчбук">
+<div class="book">
+<button class="book-close" id="bookClose">Закрыть ✕</button>
+<div class="book-page left"><img id="bkLeft" src="images/sketch-1.jpg" alt="Скетчбук — левая страница"></div>
+<div class="book-page right"><img id="bkRight" src="images/sketch-2.jpg" alt="Скетчбук — правая страница"></div>
+<div class="book-spine"></div>
+<div class="flipper" id="bkFlip">
+<div class="face front"><img id="bkFront" src="" alt=""></div>
+<div class="face back"><img id="bkBack" src="" alt=""></div>
+</div>
+<button class="book-arrow prev" id="bkPrev" aria-label="Предыдущий разворот">←</button>
+<button class="book-arrow next" id="bkNext" aria-label="Следующий разворот">→</button>
+</div>
+</div>
+
+<script>
+// Тултипы
+(function() {
+const tip = document.getElementById("tip"); if (!tip) return;
+document.querySelectorAll(".practice-item[data-tip]").forEach(item => {
+item.addEventListener("mouseenter", () => { tip.textContent = item.dataset.tip; tip.classList.add("visible"); });
+item.addEventListener("mousemove", e => { tip.style.left = (e.clientX + 14) + "px"; tip.style.top = (e.clientY + 14) + "px"; });
+item.addEventListener("mouseleave", () => tip.classList.remove("visible"));
+});
+})();
+
+// Появление секций
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+// Модальное окно формы
+const modalOverlay = document.getElementById('modalOverlay');
+const openModalBtn = document.getElementById('openModal');
+const closeModalBtn = document.getElementById('modalClose');
+const contactForm = document.getElementById('contactForm');
+const successModal = document.getElementById('successModal');
+const closeSuccessBtn = document.getElementById('closeSuccess');
+
+openModalBtn.addEventListener('click', () => {
+modalOverlay.classList.add('open');
+document.body.style.overflow = 'hidden';
+});
+
+function closeModal() {
+modalOverlay.classList.remove('open');
+document.body.style.overflow = '';
+}
+closeModalBtn.addEventListener('click', closeModal);
+modalOverlay.addEventListener('click', e => { if (e.target === modalOverlay) closeModal(); });
+
+contactForm.addEventListener('submit', e => {
+e.preventDefault();
+closeModal();
+successModal.classList.add('open');
+document.body.style.overflow = 'hidden';
+contactForm.reset();
+});
+
+closeSuccessBtn.addEventListener('click', () => {
+successModal.classList.remove('open');
+document.body.style.overflow = '';
+});
+successModal.addEventListener('click', e => {
+if (e.target === successModal) { successModal.classList.remove('open'); document.body.style.overflow = ''; }
+});
+
+document.addEventListener('keydown', e => {
+if (modalOverlay.classList.contains('open') && e.key === 'Escape') closeModal();
+if (successModal.classList.contains('open') && e.key === 'Escape') { successModal.classList.remove('open'); document.body.style.overflow = ''; }
+});
+
+// Книжка
+const SPREADS = [
+{ left: "images/sketch-1.jpg", right: "images/sketch-2.jpg" },
+{ left: "images/sketch-3.jpg", right: "images/sketch-4.jpg" },
+{ left: "images/sketch-5.jpg", right: "images/sketch-6.jpg" }
+];
+const overlay = document.getElementById("bookOverlay");
+const bkLeft = document.getElementById("bkLeft"), bkRight = document.getElementById("bkRight");
+const flip = document.getElementById("bkFlip"), bkFront = document.getElementById("bkFront"), bkBack = document.getElementById("bkBack");
+const bkPrev = document.getElementById("bkPrev"), bkNext = document.getElementById("bkNext");
+let bkIndex = 0, bkBusy = false;
+
+function bkRender() {
+bkLeft.src = SPREADS[bkIndex].left; bkRight.src = SPREADS[bkIndex].right;
+bkPrev.disabled = bkIndex === 0; bkNext.disabled = bkIndex === SPREADS.length - 1;
+}
+
+function bkGo(dir) {
+if (bkBusy) return; const next = bkIndex + dir; if (next < 0 || next >= SPREADS.length) return;
+bkBusy = true;
+if (dir === 1) {
+bkRight.src = SPREADS[next].right; bkFront.src = SPREADS[bkIndex].right; bkBack.src = SPREADS[next].left;
+flip.style.left = "50%"; flip.style.transformOrigin = "left center";
+} else {
+bkLeft.src = SPREADS[next].left; bkFront.src = SPREADS[bkIndex].left; bkBack.src = SPREADS[next].right;
+flip.style.left = "0"; flip.style.transformOrigin = "right center";
+}
+flip.style.display = "block"; flip.style.transform = "rotateY(0deg)";
+requestAnimationFrame(() => requestAnimationFrame(() => { flip.style.transform = dir === 1 ? "rotateY(-180deg)" : "rotateY(180deg)"; }));
+setTimeout(() => { bkIndex = next; flip.style.display = "none"; flip.style.transform = "rotateY(0deg)"; bkRender(); bkBusy = false; }, 900);
+}
+
+bkPrev.addEventListener("click", () => bkGo(-1));
+bkNext.addEventListener("click", () => bkGo(1));
+document.getElementById("openBook").addEventListener("click", () => { bkIndex = 0; bkRender(); overlay.classList.add("open"); document.body.style.overflow = "hidden"; });
+
+function bkClose() { overlay.classList.remove("open"); document.body.style.overflow = ""; }
+document.getElementById("bookClose").addEventListener("click", bkClose);
+overlay.addEventListener("click", e => { if (e.target === overlay) bkClose(); });
+document.addEventListener("keydown", e => {
+if (!overlay.classList.contains("open")) return;
+if (e.key === "Escape") bkClose(); if (e.key === "ArrowRight") bkGo(1); if (e.key === "ArrowLeft") bkGo(-1);
+});
+</script>
+</body>
+</html>

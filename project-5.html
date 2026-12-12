@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Проект 05 — Нейрогенерации и промт-инжиниринг. СКАРИДАЙ / Воронова Вита">
+<title>Нейрогенерации — СКАРИДАЙ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<header class="topbar">
+<a href="index.html">СКАРИДАЙ</a>
+<nav aria-label="Основная навигация">
+<a href="index.html#works">Проекты</a>
+<a href="index.html#diary">Скетчбук</a>
+<a href="index.html#about">Обо мне</a>
+<a href="index.html#contacts">Контакты</a>
+</nav>
+</header>
+<main class="project-page">
+<!-- HERO -->
+<section class="project-hero-alt project-hero--with-fish reveal">
+<div class="hero-bg-number" aria-hidden="true">05</div>
+<div class="project-hero-alt-top">
+<div class="section-kicker">Проект 05 / 2026</div>
+</div>
+<h1 class="project-hero-alt-title">
+<span>НЕЙРОКОНТЕНТ</span>
+<span>/ CHATGPT · GEMINI</span>
+</h1>
+<div class="project-hero-alt-bottom">
+<p class="project-hero-alt-desc">
+Работаю в основном с ChatGPT и Gemini — строю промты, веду диалог с моделью, докручиваю результат до коммерческого вида. Генерирую интерьеры для мебельных магазинов, карточки для маркетплейсов, обучаю других. Остальные нейросети — Midjourney, SD, DALL·E — подключаю по задаче, когда нужен специфический контроль формы или стиля.
+</p>
+<div class="project-hero-alt-meta">
+<div><span>Клиенты</span><strong>Мебельные бренды · Маркетплейсы</strong></div>
+<div><span>Формат</span><strong>Промт-инжиниринг · Генерация</strong></div>
+<div><span>Основные инструменты</span><strong>ChatGPT · Gemini</strong></div>
+<div><span>Дополнительно</span><strong>Midjourney · SD · DALL·E</strong></div>
+</div>
+</div>
+<div class="floating-fish" aria-hidden="true">
+<img src="images/fish1.png" alt="">
+</div>
+</section>
+<!-- КОНТЕКСТ / ТЗ -->
+<section class="project-context reveal">
+<div class="project-context-inner">
+<div class="section-kicker">01 / Задача</div>
+<h2 class="section-heading">ЗАЧЕМ ЭТО<br>НУЖНО.</h2>
+<div class="project-context-grid">
+<div class="project-context-col">
+<h3>Исходные данные</h3>
+<p>Нейросети — это не магия и не замена дизайнеру. Это инструмент, который ускоряет работу в разы, если уметь с ним говорить. Проблема в том, что большинство либо боится их, либо ждёт волшебной кнопки, которая всё сделает сама.</p>
+<p>Мой подход — осознанное использование: чёткие промты, контроль результата, понимание, где модель сильна, а где нужен человек. Основной фокус — коммерческие задачи: интерьеры для мебельных магазинов и карточки товаров для маркетплейсов.</p>
+</div>
+<div class="project-context-col">
+<h3>Что получается</h3>
+<p>Контент, который раньше требовал съёмочной группы, студии, реквизита и недели работы, теперь собирается за часы. Но ключевое слово — «собирается»: я не просто жму «сгенерировать», а проектирую результат через промт, референсы и постобработку.</p>
+<p>Параллельно веду обучение: показываю, как выстраивать промты, как работать с референсами, как не утонуть в вариантах и довести генерацию до коммерческого вида.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 03 / ПРОМТ-ИНЖИНИРИНГ С ПРИМЕРОМ -->
+<section class="project-block project-block--mockups reveal">
+<div class="project-block-head">
+<div class="section-kicker">02 / Промт-инжиниринг</div>
+<h2 class="section-heading">ЯЗЫК,<br>КОТОРЫЙ ПОНИМАЕТ ИИ.</h2>
+</div>
+<div class="project-block-body">
+<!-- Оранжевое поле с промтом -->
+<div style="background:var(--orange);padding:clamp(30px,5vw,60px);max-width:860px;margin:0 auto;position:relative;color:#fff;">
+<div style="position:absolute;top:20px;left:30px;font-size:80px;line-height:1;font-family:Georgia,serif;opacity:.3;">"</div>
+<div style="position:absolute;bottom:10px;right:30px;font-size:80px;line-height:1;font-family:Georgia,serif;opacity:.3;">"</div>
+<div style="position:relative;z-index:2;">
+<div style="font-size:10px;text-transform:uppercase;letter-spacing:.08em;opacity:.7;margin-bottom:20px;">Пример промта · интерьер для мебельного каталога</div>
+<p style="font-size:15px;line-height:1.8;margin:0;font-weight:500;">
+Минималистичная гостиная в скандинавском стиле, мягкий дневной свет через льняные шторы, серый диван из boucle ткани в центре композиции, деревянный пол в ёлочку, тёплая бежевая стена, декоративные подушки натуральных оттенков, живое растение в углу, editorial-съёмка на 35mm, мягкие тени, пастельная палитра, высокая детализация, фотореалистичный стиль
+</p>
+</div>
+</div>
+<div class="block-text block-text--two-col" style="margin-top:40px;">
+<div>
+<p>Хороший промт — это не набор слов, а структура. Я работаю по схеме: субъект + контекст + стиль + свет + композиция + технические параметры. Каждый слой влияет на результат, и если убрать хоть один — картинка рассыпается.</p>
+</div>
+<div>
+<p>В ChatGPT и Gemini такая структура работает особенно хорошо — модели чётко считывают каждый слой. Чем точнее описание, тем меньше итераций нужно, чтобы попасть в цель. Но важно не перегружать: модель должна дышать.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 04 / ИНТЕРЬЕРЫ ДЛЯ МЕБЕЛИ -->
+<section class="project-block project-block--illustration reveal">
+<div class="project-block-head">
+<div class="section-kicker">03 / Интерьеры</div>
+<h2 class="section-heading">МЕБЕЛЬ<br>В КОНТЕКСТЕ.</h2>
+</div>
+<div class="project-block-body">
+<div class="block-figure-wrap">
+<figure class="block-figure block-figure--square">
+<img src="images/project-5-3.jpg" alt="Интерьер для мебельного магазина" loading="lazy">
+</figure>
+<div class="block-caption">03 / Генерация интерьера для каталога</div>
+</div>
+<div class="block-text">
+<p>Основная коммерческая задача — создавать интерьеры, в которых мебель выглядит как в жизни, но без затрат на фотостудию. Заказчик присылает фото товара, я встраиваю его в сгенерированное пространство: подбираю стиль, свет, окружение.</p>
+<p>Работаю сериями: один бренд — одна визуальная вселенная. Все интерьеры в каталоге выглядят как из одного журнала, но каждый снимает свой товар. Это даёт бренду узнаваемость без единой фотосессии. ChatGPT и Gemini отлично держат стиль в длинной серии — один раз задал тон, и дальше работаешь по шаблону.</p>
+</div>
+</div>
+</section>
+<!-- 05 / КАТОЧКИ ДЛЯ МАРКЕТПЛЕЙСОВ -->
+<section class="project-block project-block--mockups reveal">
+<div class="project-block-head">
+<div class="section-kicker">04 / Маркетплейсы</div>
+<h2 class="section-heading">КАРТОЧКИ,<br>КОТОРЫЕ ПРОДАЮТ.</h2>
+</div>
+<div class="project-block-body">
+<figure class="block-figure--natural">
+<img src="images/project-5-4.jpg" alt="Карточка товара для маркетплейса" loading="lazy">
+<figcaption class="block-caption">04 / Карточка товара · Wildberries / Ozon</figcaption>
+</figure>
+<div class="block-text block-text--two-col">
+<p>Карточка на маркетплейсе — это 3 секунды внимания. За это время нужно показать товар, передать настроение и заставить нажать «в корзину». Нейросеть здесь идеальна: можно быстро сгенерировать десятки вариантов фона, окружения, стиля — и выбрать тот, что работает.</p>
+<p>Делаю серии: главный кадр с товаром, лайфстайл-сцена, детали, инфографика. Всё в едином стиле, чтобы карточка выглядела как мини-бренд внутри площадки. Gemini особенно хорош для быстрых итераций — можно за час прогнать 20 вариантов и отобрать лучшие.</p>
+</div>
+</section>
+<!-- КЕЙС: ПРАВИЛА МЕБЕЛИ -->
+<section class="project-block reveal">
+<div class="project-block-head">
+<div class="section-kicker">Кейс / Правила мебели</div>
+<h2 class="section-heading">ОТ ФОТО<br>КАТАЛОГА К<br>ЖИВОЙ СЦЕНЕ.</h2>
+</div>
+<div class="block-text block-text--two-col" style="margin-bottom: 30px;">
+<div>
+<h3 style="font-size:14px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px;">Задача</h3>
+<p>Бренд прислал фото кровати — серая, на пустом фоне, в углу комнаты. Выглядит аккуратно, но мертво. Запрос: добавить жизни, показать, что кровать мягкая, безопасная и подходит для детей. Сделать карточку для маркетплейса.</p>
+</div>
+<div>
+<h3 style="font-size:14px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px;">Решение</h3>
+<p>Взяла исходное фото как референс формы и цвета. В Gemini сгенерировала сцену: детская комната, праздник, двое детей прыгают на кровати с подушками. Тёплый свет, гирлянды, ёлка — всё, что создаёт ощущение уюта и безопасности. Потом собрала карточку: добавила название модели, размер, иконки преимуществ, выноску про фактуру ткани.</p>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:900px;margin:0 auto;">
+<figure style="margin:0;overflow:hidden;background:#d7d0c5;">
+<img src="images/project-5-case-1.jpg" alt="Исходное фото кровати" loading="lazy" style="width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;">
+<figcaption style="padding:12px 0 0;font-size:10px;text-transform:uppercase;letter-spacing:.035em;color:var(--blue);">01 / Было · исходное фото</figcaption>
+</figure>
+<figure style="margin:0;overflow:hidden;background:#d7d0c5;">
+<img src="images/project-5-case-2.jpg" alt="Сгенерированная сцена" loading="lazy" style="width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;">
+<figcaption style="padding:12px 0 0;font-size:10px;text-transform:uppercase;letter-spacing:.035em;color:var(--blue);">02 / Стало · живая сцена</figcaption>
+</figure>
+<figure style="margin:0;overflow:hidden;background:#d7d0c5;">
+<img src="images/project-5-case-3.jpg" alt="Финальная карточка" loading="lazy" style="width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;">
+<figcaption style="padding:12px 0 0;font-size:10px;text-transform:uppercase;letter-spacing:.035em;color:var(--blue);">03 / Итог · карточка с инфографикой</figcaption>
+</figure>
+</div>
+<div class="block-text block-text--two-col" style="margin-top: 30px;">
+<div>
+<h3 style="font-size:14px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px;">Промт-подход</h3>
+<p>Не просила «сделай красиво». Описала сцену послойно: субъект (дети 4-6 лет, пижамы, прыгают с подушками), среда (детская, праздник, гирлянды, звёзды на стене, ёлка слева), свет (тёплый, боковой, от окна), настроение (радость, безопасность, семья). Модель сама подобрала детали, но направление было задано чётко.</p>
+</div>
+<div>
+<h3 style="font-size:14px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px;">Результат</h3>
+<p>Карточка работает: кровать показана в жизни, дети демонстрируют мягкость и безопасность, инфографика даёт ключевые факты (размер, без сборки, доставка в скрутке, фактура ткани). Бренд получил готовый материал для WB и Ozon без фотосессии.</p>
+</div>
+</div>
+</section>
+<!-- 06 / ПРОЦЕСС -->
+<section class="project-steps reveal">
+<div class="project-steps-head">
+<div class="section-kicker">05 / Процесс</div>
+<h2 class="section-heading">ОТ ЗАПРОСА<br>ДО РЕЗУЛЬТАТА.</h2>
+</div>
+<div class="project-steps-grid">
+<div class="step-card">
+<span>01</span>
+<h3>Бриф и референсы</h3>
+<p>Разбираю задачу: что за товар, кто аудитория, какой стиль нужен. Собираю мудборд — без него промт будет слепым.</p>
+</div>
+<div class="step-card">
+<span>02</span>
+<h3>Структура промта</h3>
+<p>Собираю промт по слоям: объект, среда, свет, стиль, камера, параметры. Каждый слой тестирую отдельно в ChatGPT или Gemini.</p>
+</div>
+<div class="step-card">
+<span>03</span>
+<h3>Диалог с моделью</h3>
+<p>Запускаю серию, смотрю, куда «уходит» модель, корректирую промт, меняю параметры. Работаю итерациями, не одной кнопкой.</p>
+</div>
+<div class="step-card">
+<span>04</span>
+<h3>Отбор и доработка</h3>
+<p>Из 50–100 вариантов оставляю 3–5. Дорабатываю через уточняющие промты, inpainting, upscale, цветокоррекцию.</p>
+</div>
+<div class="step-card">
+<span>05</span>
+<h3>Встраивание товара</h3>
+<p>Если нужно — вставляю реальное фото товара в сгенерированный интерьер. Подгоняю свет, тени, перспективу.</p>
+</div>
+<div class="step-card">
+<span>06</span>
+<h3>Постобработка</h3>
+<p>Финальная цветокоррекция, ретушь, подготовка под формат площадки: сайт, маркетплейс, соцсети.</p>
+</div>
+<div class="step-card">
+<span>07</span>
+<h3>Серия и система</h3>
+<p>Собираю единый стиль для всего каталога. Промты сохраняю как шаблоны — для следующих товаров бренда.</p>
+</div>
+<div class="step-card">
+<span>08</span>
+<h3>Передача и обучение</h3>
+<p>Отдаю результат + документацию: как использовать промты, что можно менять, как масштабировать.</p>
+</div>
+</div>
+</section>
+<!-- 10 / ОБУЧЕНИЕ -->
+<section class="project-block reveal">
+<div class="project-block-head">
+<div class="section-kicker">06 / Обучение</div>
+<h2 class="section-heading">ДЕЛЮСЬ<br>ОПЫТОМ.</h2>
+</div>
+<div class="block-text block-text--two-col" style="margin-top: 20px;">
+<p>Провожу обучение по промт-инжинирингу: от базы до коммерческого применения. Не «как нажать кнопку», а как думать промтами, как выстраивать процесс, как интегрировать нейросеть в реальную работу дизайнера или бренда.</p>
+<p>Формат — практика на реальных задачах: ученики генерируют интерьеры, карточки, концепции. К концу курса у каждого — портфолио и рабочий набор промтов под свои задачи. Учу работать именно с ChatGPT и Gemini, но показываю, как переносить навыки на другие модели.</p>
+</div>
+</div>
+</section>
+<!-- CTA / ОБСУДИТЬ ПРОЕКТ -->
+<section class="project-cta reveal">
+<div class="project-cta-inner">
+<div class="project-cta-text">
+<div class="section-kicker">Хотите так же?</div>
+<h2 class="section-heading">ДАВАЙТЕ<br>ПОГОВОРИМ.</h2>
+<p>Нейрогенерации, промт-инжиниринг, обучение, коммерческие проекты — расскажите, что нужно, а я подумаю, как это собрать.</p>
+</div>
+<a href="mailto:vorvi.ri@yandex.ru" class="cta-button">
+<span>Написать мне</span>
+<svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" fill="currentColor"/></svg>
+</a>
+</div>
+<div class="cta-fish" aria-hidden="true"><img src="images/fish1.png" alt=""></div>
+</section>
+<!-- НАВИГАЦИЯ -->
+<nav class="project-nav reveal" aria-label="Навигация между проектами">
+<a href="project-4.html" class="project-nav-prev">
+<span class="nav-arrow">←</span>
+<div class="nav-text">
+<div class="nav-label">Назад</div>
+<div class="nav-title">04 / UX/UI · 2026</div>
+</div>
+</a>
+<a href="index.html#works" class="project-nav-next">
+<div class="nav-text">
+<div class="nav-label">В начало</div>
+<div class="nav-title">Все проекты</div>
+</div>
+<span class="nav-arrow">→</span>
+</a>
+</nav>
+</main>
+<footer>
+<span>© СКАРИДАЙ / ВОРОНОВА ВИТА</span>
+<a href="index.html">На главную ↑</a>
+<span>Сделано с интересом</span>
+</footer>
+<script>
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); }
+});
+}, { threshold: 0.08 });
+document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
